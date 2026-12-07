@@ -1,11 +1,13 @@
-# hello uvue
+# 小传说
 
-uvue 的 vue 语法测试工程。
+《小传说》自制版卡牌游戏，基于 uni-app x 开发。暂定 2 人对战。
 
-每个页面均需配置自动化测试脚本，详见[自动化测试](https://uniapp.dcloud.net.cn/worktile/auto/hbuilderx-extension/)
+## 设计文档
 
-### 仓库分支与 HBuilder 版本对应关系
+- [游戏规则](小传说-游戏规则.md)
+- [卡牌设计规则](小传说-卡牌设计规则.md)
+- [新阵营设计：机械 · 植物 · 野兽](小传说-新阵营设计.md)
 
-- master 对应 [HBuilder](https://www.dcloud.io/hbuilderx.html) 正式版
-- alpha 对应 [HBuilder](https://www.dcloud.io/hbuilderx.html) Alpha 版
-- dev 对应 [HBuilder](https://www.dcloud.io/hbuilderx.html) 内部 dev 版
+## 开发
+
+用 HBuilderX 打开本目录运行。
